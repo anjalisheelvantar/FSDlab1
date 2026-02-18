@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lab 1: Multi-Break Grid</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <style>
+        body {background-color: #99f2f2; font-family: sans-serif;}
+        .lab header {background-color: #0d6efd; color: white; padding: 2rem;margin-bottom: 2rem;}
+        .grid-box{
+            background-color: white;
+            border: 2px solid #dee2ed;
+            border-radius: 5px;
+            padding: 20px;
+            text-align: center;
+            margin-bottom: 1rem;
+            min-height: 100px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <header class="lab-header text-center">
+        <div class="container">
+            <h1>Lab 1: Multi-Break Grid</h1>
+            <p>Mastering Responsive layouts with bootstrap 12-column system</p>
+        </div>
+    </header>
+
+    <main class="container">
+        <section class="alert alert-info shadow-sm mb-5">
+            <h5><i class="bi bi-info-circle"></i> Quick Focus task</h5>
+            <p>Modify the column classes in grid below to achive the following:</p>
+            <ol>
+                <li><strong>Mobile:</strong>1 item per row</li>
+                <li><strong>Tablet:</strong>2 items per row</li>
+                <li><strong>Desktop:</strong>4 items per row</li>
+            </ol>
+        </section>
+
+        <div class="row">
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="grid-box shodow-sm">Card1</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="grid-box shodow-sm">Card2</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="grid-box shodow-sm">Card3</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="grid-box shodow-sm">Card4</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="grid-box shodow-sm">Card5</div>
+            </div>
+            <div class="col-12 col-md-6 col-lg-4">
+                <div class="grid-box shodow-sm">Card6</div>
+            </div>
+        </div>
+
+        <div class="card mt-5">
+            <div class="card-body">
+                <h5 class="card-title text-primary">Concept summary</h5>
+                <p class="card-text">
+                    Bootstrap uses a <strong>column-grid</strong>.
+                    if you set a class to <code>-md-</code> and <code>-ig-</code> allow the layout to change dynamically when the screen is resized.
+                </p>
+            </div>
+        </div>
+    </main>
+
+    <footer class="text-center mt-5 text-muted py-3">
+        <small>Warmup lab series &copy;2026</small>
+    </footer>
+    
+</body>
+</html>
